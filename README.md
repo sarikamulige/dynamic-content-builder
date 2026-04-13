@@ -3,9 +3,9 @@ a react-based web app to create and manage dynamic content blocks.
 
 🚀 Features
 ➕ Add different types of blocks:
-Text block
-Header block
-Image block (via URL)
+.Text block
+.Header block
+.Image block (via URL)
 ✏️ Edit content in real-time
 🔀 Drag and drop to reorder blocks
 🗑️ Delete blocks
